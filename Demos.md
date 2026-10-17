@@ -13,9 +13,9 @@ Dials, bars and a big number following the same alert levels.
 [![Dashboard](https://raw.githubusercontent.com/jdredd87/UVSCAN/main/docs/media/win-dashboard.webp)](https://github.com/jdredd87/UVSCAN/blob/main/docs/media/win-dashboard.mp4)
 
 ### Live chart
-The running scan as a chart, one lane per channel, with level bands.
+The running scan as a chart in the *Live* page (**Grid | Chart**), one lane per channel, with level bands.
 
-[![Live chart](https://raw.githubusercontent.com/jdredd87/UVSCAN/main/docs/media/win-live-chart.webp)](https://github.com/jdredd87/UVSCAN/blob/main/docs/media/win-live-chart.mp4)
+![Live chart](https://raw.githubusercontent.com/jdredd87/UVSCAN/main/docs/images/live-chart.png)
 
 ### Log viewer
 A recorded drive: select a pull, zoom to it, play it back, switch to lanes.
