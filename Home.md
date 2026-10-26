@@ -15,8 +15,12 @@
 - **Live data** — up to 48 bytes of PIDs streamed from the PCM, about 10 updates a second, with min / max, calculated PIDs and the AVT's analog inputs.
 - **Alerts** — green / yellow / red levels per PID that recolour the row and the gauge, flash and sound an alarm.
 - **Dashboard** — dial, bar and big‑number gauges.
+- **Quick start** — one tap (or a desktop shortcut) to pick a scan list and dashboard, connect, scan, log and go full screen.
 - **Live chart and log viewer** — charts in lanes or overlaid, playback at 0.25×‑20×, zoom, selections with min / avg / max, saved views.
-- **CSV logging**, **trouble codes** from every module, **VIN / OS ID**, **real‑time controls** (GM mode $AE), a **PID editor** and a **search of the PCM** for every PID it answers.
+- **Live view on the network** — the grid, the live chart and the dashboard in a web browser on any phone, tablet or laptop on the same Wi‑Fi, nothing to install; the chart is what UVScan's shows, and each device can pick its own PIDs.
+- **Logs** — CSV logging with marks and log names from a pattern; a page to open, share, rename and clear out logs; and **sending logs while logging** by email (or on Windows to a folder) for a crew away from the car.
+- **Sensors** — a wideband, an EGT box or anything that sends numbers on a serial, Bluetooth or network port, read beside the car and logged, charted and alerted on like the PCM's PIDs.
+- **Trouble codes** from every module, **VIN / OS ID**, **real‑time controls** (GM mode $AE), a **PID editor** and a **search of the PCM** for every PID it answers.
 - **ELM327 adapters** — Bluetooth, USB or Wi‑Fi, about 10 updates a second too; only the AVT's analog inputs are missing.
 - **Installer and updates** — a Windows setup program, and a daily check for a newer release (*More → About*).
 - **Simulator** — everything works without a car.
