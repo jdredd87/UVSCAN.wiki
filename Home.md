@@ -1,6 +1,6 @@
 **UVScan** is a data logger and scan tool for GM vehicles on **J1850 VPW (GM Class 2)**, using an **AVT‑841** (or 838 / 842) interface or an **ELM327** type adapter (Bluetooth, USB or Wi‑Fi). It was written for the 1996‑2005 GM V6s (3100 / 3400 / 3800) and works with any Class 2 PCM. It runs on **Windows** and **Android** phones and tablets, from one Delphi 13 FireMonkey code base with no third‑party components.
 
-**Download:** the Windows setup program is on the **[latest release](https://github.com/jdredd87/UVSCAN/releases/latest)**; UVScan checks for newer ones itself and offers to install them.
+**Download:** the Windows setup program and the Android APK are on the **[latest release](https://github.com/jdredd87/UVSCAN/releases/latest)**; UVScan checks for newer ones itself and offers them. The APK installs without the Play Store: see [[Getting started on Android|Getting-Started-on-Android]].
 
 [![Live data on Windows](https://raw.githubusercontent.com/jdredd87/UVSCAN/main/docs/media/win-live.webp)](https://github.com/jdredd87/UVSCAN/blob/main/docs/media/win-live.mp4)
 
@@ -22,7 +22,7 @@
 - **Sensors** — a wideband, an EGT box or anything that sends numbers on a serial, Bluetooth or network port, read beside the car and logged, charted and alerted on like the PCM's PIDs.
 - **Trouble codes** from every module, **VIN / OS ID**, **real‑time controls** (GM mode $AE), a **PID editor** and a **search of the PCM** for every PID it answers.
 - **ELM327 adapters** — Bluetooth, USB or Wi‑Fi, about 10 updates a second too; only the AVT's analog inputs are missing.
-- **Installer and updates** — a Windows setup program, and a daily check for a newer release (*More → About*).
+- **Installer and updates** — a Windows setup program, an Android APK, and a daily check for a newer release (*More → About*).
 - **Simulator** — everything works without a car.
 
 ## Pages

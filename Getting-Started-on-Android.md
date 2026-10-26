@@ -4,17 +4,21 @@
 - An adapter:
   - an **ELM327** type adapter that supports J1850 VPW over **Bluetooth** or **Wi‑Fi** (no cable to the phone; the vLinker FD and a cheap Wi‑Fi clone have been tried), or
   - the **AVT‑841** on a USB‑serial adapter UVScan can drive — **FTDI**, **CP210x**, **CH340 / CH341**, **CDC‑ACM**, or the **Keyspan USA‑19HS** — with **USB host / OTG** and an OTG cable, or an AVT with an **Ethernet port** on the same network as the phone.
-- There is no store release or APK download yet: the APK is built from the source with **Delphi 13**.
 
-## Build and install
+## Install
 
-With the phone on adb (USB, or Wi‑Fi so the phone's USB port stays free for the adapter):
+UVScan isn't in the Play Store; the APK on the release page is the app itself.
 
-```
-build.cmd android install
-```
+1. On the phone, open the **[latest release](https://github.com/jdredd87/UVSCAN/releases/latest)** and, under **Assets**, tap **`UVScan-<version>-build<n>.apk`** to download it.
+2. Open it: tap the download when it finishes, or find it in **Files** / **My Files** → **Downloads**.
+3. Android says it isn't allowed to install unknown apps from this source: tap **Settings**, turn on **Allow from this source**, go back and tap **Install**. (Android 7 and older: **Settings → Security → Unknown sources**.)
+4. If **Play Protect** says it doesn't know the developer, tap **More details → Install anyway**.
 
-builds `Android64\Debug\UVScan\bin\UVScan.apk` and installs it. Any other way of installing an APK works too.
+**Updates:** UVScan checks once a day and opens the release page when there is a newer one. Install the new APK the same way: it goes over the one you have and keeps your settings, PIDs, dashboards and logs. Don't uninstall first; uninstalling deletes the settings and the logs in UVScan's folder.
+
+From a PC with adb: `adb install -r UVScan-<version>-build<n>.apk`. More in the [user guide](https://github.com/jdredd87/UVSCAN/blob/main/docs/user-guide.md#installing-on-android).
+
+**From the source** instead: with the phone on adb (USB, or Wi‑Fi so the phone's USB port stays free for the adapter), `build.cmd android install` with **Delphi 13** builds `Android64\Debug\UVScan\bin\UVScan.apk` and installs it. That one is signed with a different key than the releases, so switching between the two means uninstalling first (copy the logs off before that). See the [development notes](https://github.com/jdredd87/UVSCAN/blob/main/docs/development.md).
 
 ## First connection
 
